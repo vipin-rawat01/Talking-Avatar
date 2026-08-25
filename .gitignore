@@ -39,3 +39,14 @@ checkpoints/
 
 .claude/
 .agents/
+
+# Bundled default avatars: the Dockerfile COPYs these into the image, so they
+# must stay tracked even though the rest of data/ (runtime avatars, uploads)
+# and *.mp4 (above) are ignored. Every ancestor directory must be re-included
+# too, or git never looks inside it to evaluate the file-level negations.
+!data/
+!data/avatars/
+!data/avatars/ditto_woman/
+!data/avatars/ditto_woman/*.mp4
+!data/avatars/ditto_man/
+!data/avatars/ditto_man/*.mp4

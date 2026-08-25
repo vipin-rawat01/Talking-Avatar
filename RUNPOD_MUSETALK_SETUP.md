@@ -2,7 +2,7 @@
 
 MuseTalk is already wired into this repo (`avatars/musetalk_avatar.py`,
 `--model musetalk`), but the current RunPod Docker image
-(`ghcr.io/kathyko/livetalking-avatar`) only bundles Ditto's weights and deps.
+(`ghcr.io/vipin-rawat01/talking-avatar`) only bundles Ditto's weights and deps.
 To try MuseTalk you need to add its weights and preprocess an avatar on the
 pod. Run everything below **inside the pod**, not on Windows.
 

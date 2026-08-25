@@ -10,7 +10,7 @@ packages, activate a venv, clone Ditto, or run `python app.py` manually.
 Open **RunPod > Templates > `livetalking-ditto` > Edit** and set:
 
 ```text
-Container image:  ghcr.io/kathyko/livetalking-avatar:1f9638e
+Container image:  ghcr.io/vipin-rawat01/talking-avatar:latest
 Container disk:   40 GB
 Network volume:  50 GB or larger
 Volume mount:     /workspace
